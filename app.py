@@ -7,7 +7,7 @@ AI_HORDE_OAI = "https://oai.aihorde.net/v1"
 AI_HORDE_V2 = "https://aihorde.net/api/v2"
 
 # Анонимный ключ. Если получишь личный на aihorde.net/register — вставь сюда, будет быстрее и умнее.
-API_KEY = "0000000000"
+API_KEY = "g4VxV9w0qMtKp1CtziWJlg"
 
 HEADERS = {
     "apikey": API_KEY,
